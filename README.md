@@ -1,2 +1,3 @@
-# Contact-List
-Simple contact list in dart for app development in second semmester
+# simple_contact_list
+
+A new Flutter project.
